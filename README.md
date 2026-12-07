@@ -33,21 +33,30 @@ I build and test models in **PyTorch**, run control policies in **CARLA** and on
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/aliansgp/RL-SAC-CARLA">RL-SAC-CARLA</a></h4>
-      Autonomous driving in CARLA using Soft Actor-Critic (SAC) with RGB-LiDAR residual sensor fusion; extended in my B.Sc. thesis with hierarchical deep reinforcement learning.
+      <h4><a href="https://github.com/aliansgp/OCTA-3D-Densification">OCTA-3D-Densification</a></h4>
+      3D retinal vasculature reconstruction from sparse OCTA B-scans using HSV layer/vessel segmentation, 5th-order spline interpolation, and ECC affine registration (<i>Discover Medicine</i> 2026; Ethics <code>IR.TUMS.FARABIH.REC.1403.024</code>).
       <br/><br/>
-      <img src="https://img.shields.io/github/stars/aliansgp/RL-SAC-CARLA?style=flat-square&color=f59e0b" alt="Stars" />
-      <img src="https://img.shields.io/badge/PyTorch-CARLA-EE4C2C?style=flat-square" alt="PyTorch CARLA" />
+      <img src="https://img.shields.io/badge/Discover%20Medicine-2026-2563EB?style=flat-square" alt="Discover Medicine 2026" />
+      <img src="https://img.shields.io/badge/OpenCV-SciPy-6366F1?style=flat-square" alt="OpenCV SciPy" />
+      <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT" />
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/aliansgp/NARX-Transformer-SoH">NARX-Transformer-SoH</a></h4>
-      Multi-cycle Transformer with NARX dynamics for long-term lithium-ion battery State of Health (SoH) forecasting (IEEE TIM 2024).
+      <h4><a href="https://github.com/aliansgp/SAC-NARX-Fusion-CARLA">SAC-NARX-Fusion-CARLA</a></h4>
+      Autonomous driving in CARLA using Soft Actor-Critic (SAC) with RGB-tracking residual sensor fusion and NARX exogenous inputs (<i>RoboCup Symposium 2024</i>, Springer LNCS).
       <br/><br/>
-      <img src="https://img.shields.io/badge/Time%20Series-Transformer-0EA5E9?style=flat-square" alt="Transformer" />
-      <img src="https://img.shields.io/badge/Battery-SoH-10B981?style=flat-square" alt="Battery SoH" />
+      <img src="https://img.shields.io/badge/RoboCup%202024-Springer%20LNCS-00629B?style=flat-square" alt="RoboCup 2024" />
+      <img src="https://img.shields.io/badge/PyTorch-CARLA-EE4C2C?style=flat-square" alt="PyTorch CARLA" />
+      <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT" />
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aliansgp/NARX-Transformer-SoH">NARX-Transformer-SoH</a></h4>
+      Multi-cycle Transformer encoder-decoder with NARX dynamics for long-term lithium-ion battery State of Health (SoH) forecasting (<i>IEEE TIM</i> 2024, 1.4% MAPE).
+      <br/><br/>
+      <img src="https://img.shields.io/badge/IEEE%20TIM-2024-00629B?style=flat-square" alt="IEEE TIM 2024" />
+      <img src="https://img.shields.io/badge/Time%20Series-Transformer-0EA5E9?style=flat-square" alt="Transformer" />
+    </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/aliansgp/phd-admission-audit">phd-admission-audit</a></h4>
       Open-source <code>SKILL.md</code> for coding agents that audits PhD admission and funding odds against university hard gates, pre-admission lab-peer benchmarks, and supervisor signals.
@@ -55,23 +64,16 @@ I build and test models in **PyTorch**, run control policies in **CARLA** and on
       <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-10B981?style=flat-square" alt="Agent Skill" />
       <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT" />
     </td>
-    <td width="50%" valign="top">
-      <h4>Medical Imaging &amp; Aerial Robotics <em>(Research / Private)</em></h4>
-      OCTA 3D retinal vasculature densification, binarized cardiac X-ray edge-tracking, and DJI Tello / FIRA drone gate detection &amp; tracking (1st Place Air Autonomous Race Pro, FIRA Germany &amp; Iran 2023).
-      <br/><br/>
-      <img src="https://img.shields.io/badge/FIRA%202023-1st%20Place-F59E0B?style=flat-square" alt="FIRA 2023" />
-      <img src="https://img.shields.io/badge/OpenCV-OCTA%20%2F%20X--Ray-6366F1?style=flat-square" alt="Medical CV" />
-    </td>
   </tr>
 </table>
 
 <details>
-<summary><b>More Public &amp; Private Engineering Work (Embedded, Agents, Quant, IoT)</b></summary>
+<summary><b>More Engineering Work (STM32 Control, Digital Design, Aerial Robotics)</b></summary>
 <br/>
 
-- **AI Agents &amp; Quantitative Tooling** *(private/local)*: Multi-agent pipelines built with LangGraph, LangChain, RAG, and MCP, alongside Python backtesting and z-score correlation tools.
-- **STM32 Firmware &amp; Control**: Bare-metal register drivers, FreeRTOS scheduling ([`STM32_FreeRTOS_LED_Blink`](https://github.com/aliansgp/STM32_FreeRTOS_LED_Blink)), encoder motor control ([`STM32-Motor-with-encoder-controlling`](https://github.com/aliansgp/STM32-Motor-with-encoder-controlling)), NRF24L01 wireless ([`STM32-NRF24l01`](https://github.com/aliansgp/STM32-NRF24l01)), and MQ-8 H2 sensing ([`H2_detection_2x16LCD_STM32F767ZI`](https://github.com/aliansgp/H2_detection_2x16LCD_STM32F767ZI)).
-- **IoT &amp; Digital Design**: Flask + SQLite telemetry server for SIM800/SIM900 GPRS modules, plus VHDL hardware modules ([`VHDL_Adders`](https://github.com/aliansgp/VHDL_Adders), [`VHDL_Multipliers`](https://github.com/aliansgp/VHDL_Multipliers), [`Mano-basic-computer`](https://github.com/aliansgp/Mano-basic-computer)).
+- **STM32 Firmware &amp; Real-Time Control**: Encoder motor control ([`STM32-Motor-with-encoder-controlling`](https://github.com/aliansgp/STM32-Motor-with-encoder-controlling)), FreeRTOS task scheduling ([`STM32_FreeRTOS_LED_Blink`](https://github.com/aliansgp/STM32_FreeRTOS_LED_Blink)), NRF24L01 wireless telemetry ([`STM32-NRF24l01`](https://github.com/aliansgp/STM32-NRF24l01)), MQ-8 H2 gas detection ([`H2_detection_2x16LCD_STM32F767ZI`](https://github.com/aliansgp/H2_detection_2x16LCD_STM32F767ZI)), bare-metal GPIO registers ([`STM32_GPIO_Register_Configuration`](https://github.com/aliansgp/STM32_GPIO_Register_Configuration)), microsecond timer delay ([`STM32_Micro_Second_Delay`](https://github.com/aliansgp/STM32_Micro_Second_Delay)), and LCD drivers ([`STM32_Nokia_5110_LCD`](https://github.com/aliansgp/STM32_Nokia_5110_LCD), [`STM32_LCD16x2`](https://github.com/aliansgp/STM32_LCD16x2)).
+- **Digital Design (VHDL)**: Comparative RTL implementations and testbenches ([`VHDL_Adders`](https://github.com/aliansgp/VHDL_Adders), [`VHDL_Multipliers`](https://github.com/aliansgp/VHDL_Multipliers)).
+- **Aerial Robotics &amp; Clinical CV**: 1st Place Air Autonomous Race Pro (FIRA Germany &amp; Iran 2023) and cardiac X-ray edge-tracking for pericardial rupture detection.
 
 </details>
 
